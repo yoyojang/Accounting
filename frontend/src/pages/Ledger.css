@@ -1,0 +1,301 @@
+.ledger-page {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+.ledger-header {
+  background: white;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.ledger-header h1 {
+  margin: 0;
+  color: #333;
+}
+
+.back-btn {
+  padding: 0.5rem 1rem;
+  background: #f5f7fa;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #666;
+}
+
+.tabs {
+  display: flex;
+  background: white;
+  padding: 0 1rem;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 1rem;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  color: #666;
+  font-size: 1rem;
+}
+
+.tabs button.active {
+  color: #667eea;
+  border-bottom-color: #667eea;
+}
+
+.records-section, .stats-section {
+  max-width: 800px;
+  margin: 1rem auto;
+  padding: 0 1rem;
+}
+
+.empty {
+  text-align: center;
+  color: #999;
+  padding: 3rem;
+  background: white;
+  border-radius: 12px;
+}
+
+.records-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.record-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.record-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.record-info {
+  flex: 1;
+}
+
+.record-category {
+  font-weight: 500;
+  color: #333;
+}
+
+.record-desc {
+  color: #999;
+  font-size: 0.85rem;
+}
+
+.record-meta {
+  color: #ccc;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.record-amount {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.record-amount.income {
+  color: #27AE60;
+}
+
+.record-amount.expense {
+  color: #E74C3C;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 0 0.5rem;
+}
+
+.overview-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.overview-card {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.overview-card span {
+  display: block;
+  color: #999;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.overview-card strong {
+  font-size: 1.25rem;
+}
+
+.overview-card.income strong {
+  color: #27AE60;
+}
+
+.overview-card.expense strong {
+  color: #E74C3C;
+}
+
+.overview-card.balance strong {
+  color: #667eea;
+}
+
+.charts-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.chart-card {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 12px;
+}
+
+.chart-card.full {
+  grid-column: 1 / -1;
+}
+
+.chart-card h3 {
+  margin: 0 0 1rem;
+  color: #333;
+  font-size: 1rem;
+}
+
+.chart-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.legend-item {
+  font-size: 0.8rem;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.modal h3 {
+  margin: 0 0 1.5rem;
+  color: #333;
+}
+
+.modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.modal input, .modal select {
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.type-toggle {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.type-toggle button {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  background: #f5f7fa;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #666;
+}
+
+.type-toggle button.active.expense {
+  background: #FFEBEE;
+  border-color: #E74C3C;
+  color: #E74C3C;
+}
+
+.type-toggle button.active.income {
+  background: #E8F5E9;
+  border-color: #27AE60;
+  color: #27AE60;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 0.5rem;
+}
+
+.modal-buttons button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-buttons button:first-child {
+  background: #667eea;
+  color: white;
+}
+
+.modal-buttons button:last-child {
+  background: #e0e0e0;
+  color: #666;
+}
